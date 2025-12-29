@@ -1,0 +1,31 @@
+# --- Python & Jupyter Notebooks ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Virtual Environments (Crucial to exclude) ---
+venv/
+env/
+.env
+anaconda_projects/
+
+
+# --- Large Model Weights & Checkpoints ---
+# These file types are usually too large for GitHub (over 100MB)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.tflite
+
+# --- External Libraries / Model Repos ---
+# If these folders just contain downloaded libraries and you didn't write the code inside them,
+# it is best to ignore the whole folder to save massive space.
+Depth-Anything-V2/
+segment-anything/
+YOLO-World/
+
+# --- System Metadata ---
+.DS_Store
+Thumbs.db
